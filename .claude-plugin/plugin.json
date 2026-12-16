@@ -2,14 +2,16 @@
   "name": "einar",
   "displayName": "Einar",
   "description": "Know who to ask at work. Einar finds the colleague who knows something, keeps your work profile and private notes, and passes your questions on.",
-  "version": "1.0.0",
+  "version": "1.1.5",
   "author": {
     "name": "Hafsaas Foundry",
-    "email": "andreashafsaas@gmail.com",
+    "email": "hello@einar.ai",
     "url": "https://einar.ai"
   },
   "homepage": "https://einar.ai/docs",
   "privacyPolicyUrl": "https://einar.ai/privacy/en",
+  "supportUrl": "https://einar.ai/support/en",
+  "termsOfServiceUrl": "https://einar.ai/terms/en",
   "repository": "https://github.com/coffeelyfe/einar-plugin",
   "license": "MIT",
   "keywords": [
