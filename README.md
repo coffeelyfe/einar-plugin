@@ -1,15 +1,15 @@
 # Einar
 
-Know who to ask at work. Einar keeps track of who knows what at work: what colleagues can be asked about, what they are learning, what they are passionate about, and which places and communities they know people in. Ask him in Claude or ChatGPT, and he names the colleague who can help, with a question to start from.
+Know who to ask at work. Einar keeps track of who knows what at work: what colleagues can be asked about, what they are learning, what they are passionate about, and which places and communities they know people in. Ask him in Claude, and he names the colleague who can help, with a question to start from.
 
-This plugin connects your assistant (Claude or ChatGPT) to [einar.ai](https://einar.ai) and teaches it when and how to use Einar.
+This plugin connects Claude to [einar.ai](https://einar.ai) and teaches it when and how to use Einar.
 
 ## What it contains
 
-- **The einar.ai connector** (`.mcp.json`): Einar's remote MCP server at `https://einar.ai/api/mcp`. You sign in to einar.ai with your work email (OAuth); there is no password.
-- **The `einar` skill** (`skills/einar/SKILL.md`): when to ask Einar, how to present who he finds, and which actions wait for your yes.
+- **The einar.ai connector.** You sign in to einar.ai with your work email and a one-time code. There is no password.
+- **The Einar skill.** It tells Claude when to ask Einar, how to present who he finds, and which actions wait for your yes.
 
-The plugin runs nothing on your machine. Everything it does goes through the einar.ai connector, which reads and writes only what you ask your assistant to look up, save or send, never your conversations.
+The plugin runs nothing on your machine. Everything it does goes through the einar.ai connector, which reads and writes only what you ask Claude to look up, save or send, never your conversations.
 
 ## Examples
 
@@ -29,4 +29,4 @@ Your profile is seen by your network: colleagues at your company's email domain 
 
 ## Support
 
-See [einar.ai/support/en](https://einar.ai/support/en), or email hello@einar.ai. Einar is made by Andreas Hafsaas, Hafsaas Foundry, Norway.
+See the [support page](https://einar.ai/support/en), or email hello@einar.ai. Einar is made by Andreas Hafsaas, Hafsaas Foundry, Norway.
